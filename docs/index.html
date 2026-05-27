@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dog Adoption API</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Dog Adoption API</h1>
+
+    <p>
+        API for managing dogs,
+        searches, breeds and adoption.
+    </p>
+</header>
+
+<section class="card">
+
+    <h2>GET /dogs/</h2>
+
+    <p>Get all dogs</p>
+
+    <h3>Example Response</h3>
+
+<pre>
+{
+  "message": "Dogs retrieved successfully",
+  "total": 2,
+  "data": []
+}
+</pre>
+
+</section>
+
+<section class="card">
+
+    <h2>GET /dogs/5/</h2>
+
+    <p>Get dog by ID</p>
+
+<pre>
+{
+  "message": "Dog found",
+  "data": {}
+}
+</pre>
+
+</section>
+
+<section class="card">
+
+    <h2>GET /dogs/search/wal/</h2>
+
+    <p>Search dogs by name</p>
+
+</section>
+
+<section class="card">
+
+    <h2>GET /dogs/?vaccinated=true</h2>
+
+    <p>Filter vaccinated dogs</p>
+
+</section>
+
+<section class="card">
+
+    <h2>GET /dogs/high-energy/</h2>
+
+    <p>Get high energy dogs</p>
+
+</section>
+
+</body>
+</html>
